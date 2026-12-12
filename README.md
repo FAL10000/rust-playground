@@ -1,6 +1,8 @@
 # Rust Playground
 
-My personal learning repository for studying Rust through *The Rust Programming Language* book.
+My personal learning repository for studying Rust through Brown University's interactive edition of *The Rust Programming Language*.
+
+This repository contains chapter exercises, practice programs, experiments, and projects documenting my progress in learning Rust.
 
 ## Learning Progress
 
@@ -8,7 +10,7 @@ My personal learning repository for studying Rust through *The Rust Programming 
 - [x] Chapter 2: Programming a Guessing Game
 - [ ] Chapter 3: Common Programming Concepts
 - [ ] Chapter 4: Understanding Ownership
-- [ ] Chapter 5: Using Structs
+- [ ] Chapter 5: Using Structs to Structure Related Data
 - [ ] Chapter 6: Enums and Pattern Matching
 - [ ] Chapter 7: Managing Growing Projects
 - [ ] Chapter 8: Common Collections
@@ -17,10 +19,10 @@ My personal learning repository for studying Rust through *The Rust Programming 
 
 ## Projects
 
-| Project | Chapter | Description |
+| Project | Chapter | Concepts |
 |---|---|---|
-| Hello World | 1 | Basic Rust program |
-| Guessing Game | 2 | Random number generation, user input, loops, pattern matching, and error handling |
+| Hello World | 1 | Rust fundamentals and Cargo |
+| Guessing Game | 2 | Variables, mutability, user input, type conversion, shadowing, loops, pattern matching, and error handling |
 
 ## Running the Guessing Game
 
@@ -29,6 +31,12 @@ cd guessing_game
 cargo run
 ```
 
-## Learning Resource
+## Learning Resources
 
-https://doc.rust-lang.org/book/
+**Primary resource:**
+[The Rust Programming Language — Brown University Interactive Edition](https://rust-book.cs.brown.edu/)
+
+**Supplementary resources:**
+- [Rust Standard Library Documentation](https://doc.rust-lang.org/std/)
+- [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+- [The Cargo Book](https://doc.rust-lang.org/cargo/)
